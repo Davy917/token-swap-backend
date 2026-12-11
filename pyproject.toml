@@ -1,0 +1,4 @@
+[tool.mutmut]
+source_paths = ["services.py"]
+also_copy = ["app.py", "db_types.py", "routes.py", "amm.py", "units.py", "test_case.py"]
+pytest_add_cli_args_test_selection = ["test_swap.py"]
